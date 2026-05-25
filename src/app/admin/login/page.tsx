@@ -3,6 +3,7 @@ import { useState } from "react";
 import { signIn } from "next-auth/react";
 import { useRouter } from "next/navigation";
 import { FaLock, FaEnvelope, FaEye, FaEyeSlash } from "react-icons/fa";
+import Link from "next/link";
 
 export default function LoginPage() {
   const router = useRouter();
@@ -103,6 +104,14 @@ export default function LoginPage() {
                 >
                   {showPassword ? <FaEyeSlash /> : <FaEye />}
                 </button>
+              </div>
+              <div className="flex justify-end mt-2">
+                <Link 
+                  href="/admin/forgot-password"
+                  className="text-xs text-emerald-600 hover:text-emerald-500 font-medium transition-colors"
+                >
+                  Forgot Password?
+                </Link>
               </div>
             </div>
 
